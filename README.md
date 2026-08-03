@@ -1,6 +1,7 @@
 ## My guide to HTML for Newcomers ##
 This page is created by Zuraiz, a curious learner.
-I made it after leearning HTML, CSS and begginer level Java Script.
+I made it after learning HTML, CSS and relearning begginer level Java Script.
+This features a small but precise guide to add certain file types and learn the structure of HTML
 
 ## Features ##
 A detailed work on CSS and HTML is done.
